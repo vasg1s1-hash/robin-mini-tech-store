@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mega Tech Store</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+
+<body>
+
+
+    <!-- Header -->
+    <header id="home">
+        <h1>Mega Tech Store</h1>
+        <p>the best  gaming tech you can find💻</p>
+    </header>
+
+
+    <!-- Navigation -->
+    <nav>
+        <a href="#gaming-tech">Gaming Tech</a>
+        <a href="#cart">Cart</a>
+        <a href="#contact">Contact Page</a>
+    </nav>
+
+
+    <!-- Welcome Section -->
+    <section class="welcome">
+        <h2>Welcome to My Tech Store!</h2>
+        <p>Find your favorite tech!</p>
+        <a href="#gaming-tech">
+            Explore these bargains for gaming tech
+        </a>
+    </section>
+
+
+    <!-- Gaming Tech Section -->
+    <section id="gaming-tech">
+
+
+        <h2>Our Gaming Tech</h2>
+
+
+        <div class="product-list">
+
+
+            <div class="product">
+                <div class="product-image">
+                    <img class="image-default" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ5YLdP2CPh8-i6F2GtWXF61dUjeeVTRbxWaqXemlLqwQ&s=10" alt="Keyboard">
+                    <img class="image-hover" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSBZ6tQidr5UfRIcxsG_xIDfG84JvvPV7a5mi58_BjJgq27t-CoI1oq6g&s=10" alt="Keyboard">
+                </div>
+
+
+                <h3>Ultradrive Keyboard</h3>
+                <p class="price">4.94 million VND</p>
+
+
+                <a class="buy-btn" onclick="addToCart('Ultradrive Keyboard', 4940000)">
+                    Add to Cart
+                </a>
+            </div>
+
+
+            <div class="product">
+                <div class="product-image">
+                    <img class="image-default" src="https://media.direct.playstation.com/is/image/sierialto/900max-hero-1_900x900" alt="Headset">
+                    <img class="image-hover" src="https://cdn.qosx3.space/products/1034097e-20590000-1845-4402-8fed-889765977555.jpg" alt="Headset">
+                </div>
+
+
+                <h3>Gaming Pro Headset</h3>
+                <p class="price">700 thousand VND</p>
+
+
+                <a class="buy-btn" onclick="addToCart('Gaming Pro Headset', 700000)">
+                    Add to Cart
+                </a>
+            </div>
+
+
+            <div class="product">
+                <div class="product-image">
+                    <img class="image-default" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqkTY4ITgx1hkAESwKbEQTU0PEScpvmpvcBCpTqjRtWCTAObPSDYK3Ato&s=10" alt="VR Headset">
+                    <img class="image-hover" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRjxgpDUjmK-eN0A7MjGgOf9Isf2vFzxNRpNVkhNOgBj6L9sLeV7kRxsv4&s=10" alt="VR Headset">
+                </div>
+
+
+                <h3>VR Realistic Experience Pro</h3>
+                <p class="price">6.78 million VND</p>
+
+
+                <a class="buy-btn" onclick="addToCart('VR Realistic Experience Pro', 6780000)">
+                    Add to Cart
+                </a>
+            </div>
+
+
+            <div class="product">
+                <div class="product-image">
+                    <img class="image-default" src="https://cdn.macstories.net/img_1925-1716284492199.jpeg" alt="iPad">
+                    <img class="image-hover" src="https://i.redd.it/d82z4n46no3e1.jpeg" alt="iPad">
+                </div>
+
+
+                <h3>iPad Gaming Pro</h3>
+                <p class="price">11.32 million VND</p>
+
+
+                <a class="buy-btn" onclick="addToCart('iPad Gaming Pro', 11320000)">
+                    Add to Cart
+                </a>
+            </div>
+
+
+        </div>
+    </section>
+
+
+    <!-- Shopping Cart -->
+    <section id="cart">
+
+
+        <h2>Shopping Cart</h2>
+
+
+        <div class="cart-box">
+
+
+            <div id="cart-list"></div>
+
+
+            <hr>
+
+
+            <h3>
+                Total Items: <span id="total-items">0</span>
+            </h3>
+
+
+            <h3>
+                Total Price: <span id="total-price">0</span> VND
+            </h3>
+
+
+            <button class="clear-btn" onclick="clearCart()">
+                Clear Cart
+            </button>
+
+
+        </div>
+    </section>
+
+
+    <!-- Contact Section -->
+    <section id="contact">
+        <h2>Contact Us</h2>
+        <p>Thank you for visiting our store!</p>
+    </section>
+
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 Mega Tech Store</p>
+        <p>We hope to see you again!</p>
+    </footer>
+
+
+    <script src="script.js"></script>
+
+
+</body>
+
+
+</html>
+
+
+
